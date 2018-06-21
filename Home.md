@@ -1,4 +1,4 @@
-Welcome to the greenkeeper-lockfile wiki!
+Welcome to the patkub/greenkeeper-lockfile wiki!
 
 ### Branches
 * [circleci-firstpush](../tree/circleci-firstpush) branch adds CircleCI workflow support for greenkeeper-lockfile@1.0.0, before monorepos
