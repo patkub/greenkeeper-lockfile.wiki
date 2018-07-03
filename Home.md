@@ -9,5 +9,5 @@ Welcome to the patkub/greenkeeper-lockfile wiki!
 ### Test Repos
 Updated when a new version of `greenkeeper-lockfile` or [patkub-test-greenkeeper-lockfile-package](https://www.npmjs.com/package/patkub-test-greenkeeper-lockfile-package) gets published.
 
-* [test-gk-lock-appveyor](https://github.com/patkub/test-gk-lock-appveyor) - Test Greenkeeper Lockfile AppVeyor implementation.
-* [test-gk-lock-circleci](https://github.com/patkub/test-gk-lock-circleci)
+* [test-gk-lock-appveyor](https://github.com/patkub/test-gk-lock-appveyor) - Test Greenkeeper Lockfile AppVeyor implementation
+* [test-gk-lock-circleci](https://github.com/patkub/test-gk-lock-circleci) - Test Greenkeeper Lockfile CircleCI Implementation
